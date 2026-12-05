@@ -28,8 +28,8 @@
   "bondsMonth": "2026-12",
   "cpi": 3.1,
   "eurpln": {
-    "rate": 4.449,
     "date": "2026-12-04",
+    "rate": 4.449,
     "source": "NBP tabela A 236/A/NBP/2026"
   },
   "law": {
@@ -381,8 +381,8 @@
   "ref": 3.75,
   "updated": "2026-12-05",
   "vwce": {
-    "date": "2026-12-03",
-    "price": 170.78,
+    "price": 168.96,
+    "date": "2026-12-04",
     "source": "Xetra close"
   }
 }
