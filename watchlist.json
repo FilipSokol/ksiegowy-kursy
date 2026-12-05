@@ -1,0 +1,10 @@
+{"v":1,
+ "items":[
+  {"sym":"VWCE.DE","isin":"IE00BK5BQT80","name":"Vanguard FTSE All-World (Acc)"},
+  {"sym":"IWDA.AS","isin":"IE00B4L5Y983","name":"iShares Core MSCI World (Acc)"},
+  {"sym":"SXR8.DE","isin":"IE00B5BMR087","name":"iShares Core S&P 500 (Acc)"},
+  {"sym":"IS3N.DE","isin":"IE00BKM4GZ66","name":"iShares Core MSCI EM IMI (Acc)"},
+  {"sym":"ETFBW20TR.WA","isin":"PLBEW2000019","name":"Beta ETF WIG20TR"}
+ ],
+ "fx":["EUR","USD","GBP"],
+ "histFrom":"2020-01-01"}
