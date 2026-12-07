@@ -28,13 +28,20 @@
   "bondsMonth": "2026-12",
   "cpi": 3.1,
   "eurpln": {
-    "date": "2026-12-04",
-    "rate": 4.449,
-    "source": "NBP tabela A 236/A/NBP/2026"
+    "date": "2026-12-07",
+    "rate": 4.4395,
+    "source": "NBP tabela A 237/A/NBP/2026"
   },
   "law": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-07",
     "news": [
+      {
+        "date": "2026-12-02",
+        "impact": "low",
+        "text": "Ostatnie posiedzenie RPP w 2026 r. bez zmiany stóp. Oprocentowanie ROR/DOR w kolejnej ofercie obligacji pozostaje na dotychczasowym poziomie.",
+        "title": "RPP w grudniu bez zmian: stopa referencyjna NBP nadal 3,75%",
+        "url": "https://bank.pl/?p=566893"
+      },
       {
         "date": "2026-11-30",
         "impact": "low",
@@ -55,6 +62,13 @@
         "text": "Jeśli Prezydent podpisze (termin ok. 18.12), kar za błędy w KSeF nie będzie do 31.12.2027. Obowiązek wystawiania faktur w KSeF od 1.01.2027 obejmuje też małych podatników.",
         "title": "KSeF: odroczenie kar do końca 2027 – Senat bez poprawek, ustawa u Prezydenta",
         "url": "https://api.sejm.gov.pl/sejm/term10/processes/3245"
+      },
+      {
+        "date": "2026-11-20",
+        "impact": "low",
+        "text": "Dotyczy tylko podatku liniowego. Na ryczałcie nadal odliczasz 50% zapłaconej składki zdrowotnej od przychodu, bez tego limitu — przydatne przy porównaniu form opodatkowania.",
+        "title": "Limit odliczenia zdrowotnej na liniowym w 2027: 15 100 zł (M.P. 2026 poz. 1163)",
+        "url": "https://www.pit.pl/aktualnosci/podatek-liniowy-limit-odliczenia-skladki-zdrowotnej-wzrosnie-do-151-tys-zl-ale-nie-wszyscy-skorzystaja"
       },
       {
         "date": "2026-11-18",
@@ -93,14 +107,15 @@
         "hq4": null,
         "ike": 30099,
         "ikze": 18059.4,
-        "linLim": null,
+        "linLim": 15100,
         "min": 4950,
         "official": [
           "min",
           "avg",
           "ike",
           "ikze",
-          "hmin"
+          "hmin",
+          "linLim"
         ]
       }
     }
@@ -252,6 +267,28 @@
       "verifiedAt": "2026-11-30"
     },
     {
+      "bank": "Alior Bank",
+      "conditions": [
+        "Wniosek online z kodem PREMIA800 do 11.01.2027 + zgody marketingowe",
+        "200 zł + obrączka: w 10 dni karta w portfelu cyfrowym i 1 transakcja",
+        "200 zł: w 1. mies. po otwarciu 3 płatności kartą/BLIK, wpływ min. 1000 zł, logowanie do aplikacji",
+        "100 zł/mies. przez kolejne 4 mies. za te same warunki",
+        "Wpływ z innego banku lub z konta firmowego w Alior",
+        "Promocja może skończyć się wcześniej (pula nagród)"
+      ],
+      "effort": 2,
+      "id": "alior-konto-z-premia-ii",
+      "kind": "osobiste",
+      "maxBonus": 800,
+      "newCustomerRule": "Brak konta osobistego (ROR) w Alior w ciągu 3 lat przed wnioskiem; konto firmowe nie wyklucza",
+      "realisticBonus": 800,
+      "taxNote": "Według regulaminu zwolnione z PIT (art. 21 ust. 1 pkt 68).",
+      "title": "Alior Konto z premią II – do 800 zł + obrączka płatnicza",
+      "url": "https://www.aliorbank.pl/dam/jcr:c9730a76-1843-4c2d-82ad-e05c6c8f7c51/regulamin-sprzedazy-premiowej-alior-konto-z-premia-edycja-2.pdf",
+      "validUntil": "2027-01-11",
+      "verifiedAt": "2026-12-07"
+    },
+    {
       "bank": "BNP Paribas",
       "conditions": [
         "Wniosek o konto z Kartą Otwartą na Świat do 10.01.2027 (limit 12 500)",
@@ -379,10 +416,10 @@
     }
   ],
   "ref": 3.75,
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "vwce": {
-    "price": 168.96,
     "date": "2026-12-04",
-    "source": "Xetra close"
+    "price": 168.96,
+    "source": "quotes.json"
   }
 }
