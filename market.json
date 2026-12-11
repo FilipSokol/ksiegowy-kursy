@@ -28,9 +28,9 @@
   "bondsMonth": "2026-12",
   "cpi": 3.1,
   "eurpln": {
-    "date": "2026-12-08",
-    "rate": 4.4382,
-    "source": "NBP tabela A 238/A/NBP/2026"
+    "rate": 4.4515,
+    "date": "2026-12-10",
+    "source": "NBP tabela A 240/A/NBP/2026"
   },
   "law": {
     "asOf": "2026-12-07",
@@ -416,10 +416,10 @@
     }
   ],
   "ref": 3.75,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "vwce": {
-    "date": "2026-12-09",
-    "price": 167.18,
+    "price": 161.66,
+    "date": "2026-12-11",
     "source": "quotes.json"
   }
 }
